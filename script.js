@@ -1,127 +1,114 @@
 const CONFIG = {
-  brand: "Puma Tour Lampung",
-  waNumber: "6281270000000"
+  brand: "Watson Tour Lampung",
+  waNumber: "6285809910767"
 };
 
 const CAT_META = {
-  lampung: { label: "Wisata Lampung", desc: "Pulau Pahawang, Teluk Kiluan, Way Kambas, dan pesisir Lampung", icon: "island", g: ["#0a1d37", "#18437a"], img: "" },
-  nusantara: { label: "Nusantara Populer", desc: "4D2N Jakarta - Bandung, Bogor, Yogyakarta - Solo, Malang - Bromo, dan Bali", icon: "landmark", g: ["#0c2342", "#1f4f8c"], img: "" },
-  private: { label: "Private & Corporate", desc: "Kunjungan industri, studi banding / KKL, gathering, dan wisata rohani", icon: "group", g: ["#07162b", "#143866"], img: "" },
-  transport: { label: "Transportasi & Armada", desc: "Sewa bus pariwisata PO Sumex 97 dan armada rombongan Lampung", icon: "bus", g: ["#0b1f3b", "#1c467c"], img: "" }
+  wisata: { label: "Wisata Lampung", desc: "Pulau Pahawang, Teluk Kiluan, dan pesisir Lampung", icon: "island", g: ["#111111", "#3f3f46"], img: "" },
+  outbound: { label: "Outbound & Gathering", desc: "Outbound alam terbuka, team building, dan 70++ conceptual gathering", icon: "group", g: ["#18181b", "#3f3f46"], img: "" },
+  boardgames: { label: "Board Games Event", desc: "1st Board Games Event Organizer di Lampung (Werewolf Game & fun games)", icon: "dice", g: ["#1f1f23", "#404040"], img: "" },
+  nusantara: { label: "Tur Nusantara & B2B", desc: "Paket wisata Bandung, Yogyakarta, Malang - Bromo, dan Bali", icon: "landmark", g: ["#171717", "#404040"], img: "" }
 };
 
 const SERVICES = [
   {
-    title: "Paket Wisata ke Seluruh Nusantara",
-    desc: "City tour Lampung, Jakarta, Bandung, Bogor, Yogyakarta, Solo, Malang, Bali, dan Lombok lengkap dengan transportasi, penginapan, makan, dan guide.",
+    title: "Wisata Pulau Pahawang & Lampung",
+    desc: "Wisata bahari Pulau Pahawang, Tanjung Putus, dan Teluk Kiluan lengkap dengan perahu jelajah, snorkeling, dan pemandu Watson Crew.",
     icon: "island",
-    g: ["#0a1d37", "#18437a"],
-    img: "img/pkg-bali.webp",
-    cat: "all",
-    cta: "Lihat paket wisata",
-    wide: true
+    g: ["#111111", "#3f3f46"],
+    img: "img/pkg-pahawang.webp",
+    cat: "wisata",
+    cta: "Lihat paket wisata"
   },
   {
-    title: "Kunjungan Industri & Kunjungan Kerja",
-    desc: "Perjalanan khusus pelajar SMK, perguruan tinggi, dan lembaga ke daftar mitra perusahaan atau instansi sesuai bidang minat.",
-    icon: "briefcase",
-    g: ["#0c2342", "#1f4f8c"],
-    img: "img/srv-industri.webp",
-    cat: "private",
-    cta: "Lihat paket instansi"
+    title: "Outbound & Team Building",
+    desc: "Program outbound di alam terbuka Lampung untuk membangun komunikasi, kekompakan tim, dan suasana kerja yang segar.",
+    icon: "forest",
+    g: ["#18181b", "#3f3f46"],
+    img: "img/pkg-bogor.webp",
+    cat: "outbound",
+    cta: "Lihat paket outbound"
   },
   {
-    title: "Studi Banding / Field Trip / KKL",
-    desc: "Perjalanan pendidikan terorganisir untuk sekolah dan kampus dengan pilihan instansi tujuan sesuai kota yang dipilih.",
+    title: "70++ Conceptual Gathering",
+    desc: "Event organizer untuk corporate gathering, family gathering, dan outing komunitas dengan konsep acara yang kreatif dan terstruktur.",
     icon: "group",
-    g: ["#07162b", "#143866"],
+    g: ["#171717", "#404040"],
+    img: "img/gal-gathering.webp",
+    cat: "outbound",
+    cta: "Lihat paket gathering"
+  },
+  {
+    title: "Board Games & Werewolf Event",
+    desc: "Pelopor event board games di Lampung—mulai dari Werewolf Game hingga sesi permainan interaktif bersama Game Master.",
+    icon: "dice",
+    g: ["#1f1f23", "#404040"],
     img: "img/srv-kkl.webp",
-    cat: "private",
-    cta: "Lihat paket KKL"
+    cat: "boardgames",
+    cta: "Cek board games event"
   },
   {
-    title: "Penyewaan Bus Pariwisata",
-    desc: "Didukung penuh oleh armada bus pariwisata PO Sumex 97 (PT Sumatera Express Erasindo) sesuai kebutuhan kapasitas peserta.",
-    icon: "bus",
-    g: ["#0b1f3b", "#1c467c"],
-    img: "bus-sumex.png",
-    cat: "transport",
-    cta: "Cek sewa bus"
-  },
-  {
-    title: "Wisata Rohani (Ziarah)",
-    desc: "Layanan ziarah ke tempat ibadah dan lokasi spiritual di berbagai wilayah Indonesia dengan pendampingan guide.",
+    title: "Tur Nusantara & B2B Travel",
+    desc: "Perjalanan wisata domestik ke Bandung, Yogyakarta, Malang - Bromo, dan Bali lengkap dengan akomodasi serta kolaborasi B2B.",
     icon: "landmark",
-    g: ["#091d38", "#1b467a"],
-    img: "img/srv-ziarah.webp",
-    cat: "private",
-    cta: "Lihat paket ziarah"
+    g: ["#18181b", "#404040"],
+    img: "img/pkg-bali.webp",
+    cat: "nusantara",
+    cta: "Lihat tur Nusantara"
   },
   {
-    title: "Voucher Hotel",
-    desc: "Kerja sama penginapan di semua kota tujuan wisata mulai dari hotel bintang 2 hingga bintang 5 sesuai anggaran.",
-    icon: "bed",
-    g: ["#0d223d", "#204b7a"],
-    img: "img/srv-voucher.png",
-    waMsg: "Halo PT Puma Star Jaya, saya ingin memesan voucher hotel untuk rencana perjalanan kami.",
-    cta: "Tanya via WhatsApp"
-  },
-  {
-    title: "Ticketing Pesawat",
-    desc: "Layanan pemesanan tiket pesawat dalam negeri yang cepat dan praktis untuk perjalanan wisata maupun bisnis.",
-    icon: "plane",
-    g: ["#081b36", "#174278"],
-    img: "img/srv-pesawat.webp",
-    waMsg: "Halo PT Puma Star Jaya, saya ingin menanyakan pemesanan tiket pesawat domestik.",
-    cta: "Pesan via WhatsApp"
+    title: "Custom Trip & Event Organizer",
+    desc: "Susun itinerary, rundown acara, games, hingga kebutuhan rombongan sesuai jumlah peserta, tanggal, dan anggaran instansi Anda.",
+    icon: "briefcase",
+    g: ["#1f1f23", "#52525b"],
+    img: "img/srv-industri.webp",
+    waMsg: "Halo Watson Tour Lampung, saya ingin berkonsultasi konsep custom trip atau event organizer untuk rombongan kami.",
+    cta: "Diskusi via WhatsApp"
   }
 ];
 
 const PACKAGES = [
-  { id: "jkt-bdg-4d2n", name: "4D2N Jakarta - Bandung (Lembang, Ciwidey & City Tour)", country: "Jawa & Bali", dest: "Jakarta - Bandung", days: 4, nights: 2, cat: "nusantara", price: 1850000, unit: "orang", emoji: "🏙️", icon: "landmark", g: ["#0a1d37", "#194780"], img: "img/pkg-jakarta-bandung.webp" },
-  { id: "pahawang-1d", name: "1D Wisata Bahari & Snorkeling Pulau Pahawang Lampung", country: "Lampung", dest: "Pulau Pahawang", days: 1, nights: 0, cat: "lampung", price: 275000, unit: "orang", emoji: "🏝️", icon: "island", g: ["#0a1d37", "#194780"], img: "img/pkg-pahawang.webp" },
-  { id: "yogya-solo-4d2n", name: "4D2N Yogyakarta - Solo (Borobudur, Malioboro & Merapi)", country: "Jawa & Bali", dest: "Yogyakarta - Solo", days: 4, nights: 2, cat: "nusantara", price: 1750000, unit: "orang", emoji: "🏛️", icon: "landmark", g: ["#102542", "#265185"], img: "img/pkg-yogya.webp" },
-  { id: "malang-bromo-5d3n", name: "5D3N Malang - Batu & Sunrise Gunung Bromo", country: "Jawa & Bali", dest: "Malang - Bromo", days: 5, nights: 3, cat: "nusantara", price: 2450000, unit: "orang", emoji: "🌋", icon: "forest", g: ["#0c2342", "#215391"], img: "img/pkg-malang-bromo.webp" },
-  { id: "bogor-jkt-4d2n", name: "4D2N Bogor - Puncak - Jakarta (Taman Safari & Ancol)", country: "Jawa & Bali", dest: "Bogor - Jakarta", days: 4, nights: 2, cat: "nusantara", price: 1800000, unit: "orang", emoji: "🌿", icon: "forest", g: ["#081b36", "#174278"], img: "img/pkg-bogor.webp" },
-  { id: "bali-6d4n", name: "6D4N Bali (Tanah Lot, Ubud, Pandawa & Nusa Penida)", country: "Jawa & Bali", dest: "Bali", days: 6, nights: 4, cat: "nusantara", price: 3250000, unit: "orang", emoji: "🌺", icon: "island", g: ["#0b213f", "#1d4d88"], img: "img/pkg-bali.webp" },
-  { id: "kiluan-2d1n", name: "2D1N Tur Lumba-Lumba Teluk Kiluan & Laguna Gayau", country: "Lampung", dest: "Teluk Kiluan", days: 2, nights: 1, cat: "lampung", price: 690000, unit: "orang", emoji: "🐬", icon: "wave", g: ["#081b36", "#174278"], img: "img/pkg-kiluan.webp" },
-  { id: "pahawang-2d1n", name: "2D1N Menginap Pulau Pahawang & Jelajah Tanjung Putus", country: "Lampung", dest: "Pulau Pahawang", days: 2, nights: 1, cat: "lampung", price: 780000, unit: "orang", emoji: "🌊", icon: "island", g: ["#0c2444", "#215391"], img: "img/pkg-pahawang.webp" },
-  { id: "kunjungan-industri-4d2n", name: "4D2N Kunjungan Industri & Study Tour SMK / Kampus (Jakarta - Bandung)", country: "Jawa & Bali", dest: "Jakarta - Bandung", days: 4, nights: 2, cat: "private", price: 1750000, unit: "orang", emoji: "🎓", icon: "group", g: ["#0b1f3a", "#194378"], img: "img/hero-bandung.webp" },
-  { id: "kkl-gathering-2d1n", name: "2D1N Studi Banding, KKL & Gathering Rombongan di Lampung", country: "Lampung", dest: "Bandar Lampung", days: 2, nights: 1, cat: "private", price: 14500000, unit: "paket", emoji: "🤝", icon: "group", g: ["#07162b", "#123562"], img: "img/pkg-kiluan.webp" },
-  { id: "ziarah-4d2n", name: "4D2N Wisata Rohani & Ziarah Wali Nusantara (Jawa Tengah - Jogja)", country: "Jawa & Bali", dest: "Yogyakarta - Solo", days: 4, nights: 2, cat: "private", price: 1650000, unit: "orang", emoji: "🕌", icon: "landmark", g: ["#091d38", "#1b467a"], img: "img/pkg-yogya.webp" },
-  { id: "bus-pariwisata-1d", name: "Sewa Bus Pariwisata Medium / Big Bus (PO Sumex 97)", country: "Lampung", dest: "Bandar Lampung", days: 1, nights: 0, cat: "transport", price: 3200000, unit: "hari", emoji: "🚌", icon: "bus", g: ["#071529", "#153a6b"], img: "bus-sumex.png" }
+  { id: "pahawang-1d", name: "1D Wisata Bahari & Snorkeling Pulau Pahawang", country: "Lampung", dest: "Pulau Pahawang", days: 1, nights: 0, cat: "wisata", price: 275000, unit: "orang", icon: "island", g: ["#111111", "#3f3f46"], img: "img/pkg-pahawang.webp" },
+  { id: "outbound-1d", name: "1D Outbound Alam Terbuka & Team Building Lampung", country: "Lampung", dest: "Bandar Lampung", days: 1, nights: 0, cat: "outbound", price: 225000, unit: "orang", icon: "forest", g: ["#18181b", "#404040"], img: "img/pkg-bogor.webp" },
+  { id: "werewolf-event", name: "Werewolf Game & Board Games Event Session", country: "Lampung", dest: "Bandar Lampung", days: 1, nights: 0, cat: "boardgames", price: 1500000, unit: "sesi", icon: "dice", g: ["#171717", "#3f3f46"], img: "img/srv-kkl.webp" },
+  { id: "gathering-2d1n", name: "2D1N Conceptual & Entertaining Corporate Gathering", country: "Lampung", dest: "Pesawaran", days: 2, nights: 1, cat: "outbound", price: 850000, unit: "orang", icon: "group", g: ["#111111", "#27272a"], img: "img/gal-gathering.webp" },
+  { id: "pahawang-2d1n", name: "2D1N Menginap Pulau Pahawang & Tanjung Putus", country: "Lampung", dest: "Pulau Pahawang", days: 2, nights: 1, cat: "wisata", price: 780000, unit: "orang", icon: "island", g: ["#1f1f23", "#404040"], img: "img/gal-pahawang.webp" },
+  { id: "kiluan-2d1n", name: "2D1N Tur Lumba-Lumba Teluk Kiluan & Laguna Gayau", country: "Lampung", dest: "Teluk Kiluan", days: 2, nights: 1, cat: "wisata", price: 690000, unit: "orang", icon: "wave", g: ["#18181b", "#3f3f46"], img: "img/pkg-kiluan.webp" },
+  { id: "boardgames-gathering", name: "Board Games Night & Ice Breaking Kantor / Kampus", country: "Lampung", dest: "Bandar Lampung", days: 1, nights: 0, cat: "boardgames", price: 2500000, unit: "paket", icon: "dice", g: ["#171717", "#404040"], img: "img/srv-industri.webp" },
+  { id: "jkt-bdg-4d2n", name: "4D2N Jakarta - Bandung (Lembang, Ciwidey & City Tour)", country: "Jawa & Bali", dest: "Jakarta - Bandung", days: 4, nights: 2, cat: "nusantara", price: 1850000, unit: "orang", icon: "landmark", g: ["#111111", "#3f3f46"], img: "img/pkg-jakarta-bandung.webp" },
+  { id: "yogya-solo-4d2n", name: "4D2N Yogyakarta - Solo (Borobudur, Malioboro & Merapi)", country: "Jawa & Bali", dest: "Yogyakarta - Solo", days: 4, nights: 2, cat: "nusantara", price: 1750000, unit: "orang", icon: "landmark", g: ["#18181b", "#404040"], img: "img/pkg-yogya.webp" },
+  { id: "malang-bromo-5d3n", name: "5D3N Malang - Batu & Sunrise Gunung Bromo", country: "Jawa & Bali", dest: "Malang - Bromo", days: 5, nights: 3, cat: "nusantara", price: 2450000, unit: "orang", icon: "forest", g: ["#171717", "#3f3f46"], img: "img/pkg-malang-bromo.webp" },
+  { id: "bali-6d4n", name: "6D4N Bali (Tanah Lot, Ubud, Pandawa & Nusa Penida)", country: "Jawa & Bali", dest: "Bali", days: 6, nights: 4, cat: "nusantara", price: 3250000, unit: "orang", icon: "island", g: ["#1f1f23", "#404040"], img: "img/pkg-bali.webp" }
 ];
 
 const PARTNERS = [
-  { name: "SMK Negeri 1 Metro", role: "Instansi Pendidikan", img: "img/logo/SMKN 1 Metro.png", w: 239, h: 239 },
-  { name: "SMK Negeri 3 Metro", role: "Instansi Pendidikan", img: "img/logo/SMKN 3 Metro.png", w: 512, h: 624 },
-  { name: "SMK Negeri 1 Gedong Tataan", role: "Instansi Pendidikan", img: "img/logo/SMKN 1 Gedong Tataan.png", w: 320, h: 256 },
-  { name: "SMK Negeri 3 Terbanggi Besar", role: "Instansi Pendidikan", img: "img/logo/SMKN 3 Terbanggi Besar.png", w: 1043, h: 1019 },
-  { name: "Pascasarjana UM Metro", role: "Instansi Pendidikan", img: "img/logo/PASCASARJANA UM Metro.png", w: 768, h: 762 },
-  { name: "STAI Darussalam Lampung", role: "Instansi Pendidikan", img: "img/logo/STAI Darussalam.png", w: 84, h: 84 },
-  { name: "HIMA Hukum Perdata Unila", role: "Komunitas", img: "img/logo/HIMA Hukum Perdata Unila.png", w: 447, h: 447 }
+  { name: "70++ Gathering", role: "Conceptual & Entertaining", abbr: "70+" },
+  { name: "1st Board Games EO", role: "Pelopor di Lampung", abbr: "BG" },
+  { name: "Werewolf Game Event", role: "Interactive Team Play", abbr: "WW" },
+  { name: "Outbound Alam Terbuka", role: "Team Building & Fun Games", abbr: "OB" },
+  { name: "Pulau Pahawang Trip", role: "Wisata Bahari Lampung", abbr: "PH" },
+  { name: "Prodi PW Polinela", role: "Kuliah Tamu Industri 2025", abbr: "PN" },
+  { name: "Jakarta Travel Fair", role: "B2B Travel Showcase", abbr: "JF" }
 ];
 
 const GALLERY = [
-  { tag: "Wisata Bahari", title: "Wisata Bahari Rombongan Pahawang", loc: "Pulau Pahawang, Lampung", desc: "Kegiatan jelajah pulau dan snorkeling bersama pemandu laut serta pelampung keselamatan.", icon: "island", g: ["#081b36", "#1a4882"], img: "img/gal-pahawang.webp", wide: true },
-  { tag: "Kunjungan Industri", title: "Kunjungan Industri Pelajar & Instansi", loc: "Jakarta - Bandung", desc: "Pendampingan kunjungan SMK dan perguruan tinggi ke mitra industri dan perusahaan.", icon: "briefcase", g: ["#0a2040", "#1e518f"], img: "img/srv-industri.webp" },
-  { tag: "Study Tour", title: "Study Tour Pelajar Yogyakarta", loc: "Candi Prambanan, Yogyakarta", desc: "Perjalanan edukasi sejarah dan budaya untuk rombongan sekolah dengan pendampingan guide.", icon: "landmark", g: ["#0c2342", "#225388"], img: "img/gal-yogya.webp" },
-  { tag: "Gathering", title: "Gathering Perusahaan & Keluarga", loc: "Pantai Pesawaran, Lampung", desc: "Acara kebersamaan kantor, instansi, dan keluarga besar dengan susunan kegiatan santai.", icon: "group", g: ["#081b36", "#1a4882"], img: "img/gal-gathering.webp" },
-  { tag: "Studi Banding", title: "Studi Banding & Field Trip Kampus", loc: "Yogyakarta - Bandung", desc: "Program belajar luar kelas terorganisir untuk sekolah, kampus, dan lembaga pendidikan.", icon: "group", g: ["#0c2342", "#225388"], img: "img/srv-kkl.webp" },
-  { tag: "Tur Nusantara", title: "Rombongan Tur Pegunungan Nusantara", loc: "Malang - Bromo - Dieng", desc: "Perjalanan rombongan keluarga, komunitas, dan instansi menuju destinasi unggulan Nusantara.", icon: "forest", g: ["#07172e", "#174175"], img: "img/gal-nusantara.webp" },
-  { tag: "Wisata Rohani", title: "Wisata Rohani & Ziarah Rombongan", loc: "Jawa Tengah - Yogyakarta", desc: "Kunjungan ziarah ke tempat ibadah dan lokasi spiritual dengan bimbingan pendamping perjalanan.", icon: "landmark", g: ["#091d38", "#1b467a"], img: "img/srv-ziarah.webp" },
-  { tag: "Armada Bus", title: "Keberangkatan Armada PO Sumex 97", loc: "Lampung - Jawa - Bali", desc: "Armada bus pariwisata PO Sumex 97 (PT Sumatera Express Erasindo) untuk kenyamanan rombongan.", icon: "bus", g: ["#071529", "#153a6b"], img: "bus-sumex.png" }
+  { tag: "Wisata Bahari", title: "Trip Bahari Pulau Pahawang", loc: "Pulau Pahawang, Lampung", desc: "Kegiatan jelajah pulau dan snorkeling bersama pemandu laut serta dokumentasi Watson Crew.", icon: "island", g: ["#111111", "#3f3f46"], img: "img/gal-pahawang.webp" },
+  { tag: "Gathering", title: "Conceptual & Entertaining Gathering", loc: "Pantai Pesawaran, Lampung", desc: "Acara kebersamaan perusahaan dan komunitas dengan konsep hiburan interaktif.", icon: "group", g: ["#18181b", "#404040"], img: "img/gal-gathering.webp" },
+  { tag: "Board Games", title: "Werewolf Game & Board Games Session", loc: "Bandar Lampung", desc: "Sesi permainan Werewolf dan board games untuk mencairkan suasana tim dan komunitas.", icon: "dice", g: ["#171717", "#3f3f46"], img: "img/srv-kkl.webp" },
+  { tag: "Outbound", title: "Outbound & Team Building Alam Terbuka", loc: "Hutan & Alam Terbuka Lampung", desc: "Aktivitas team building, fun games, dan tantangan kolaborasi di alam terbuka.", icon: "forest", g: ["#1f1f23", "#404040"], img: "img/pkg-bogor.webp" },
+  { tag: "On Duty", title: "Pendampingan Watson Crew di Lapangan", loc: "Lampung & Sekitarnya", desc: "Koordinasi langsung tim Watson Crew mulai dari persiapan hingga akhir kegiatan.", icon: "briefcase", g: ["#18181b", "#404040"], img: "img/srv-industri.webp" },
+  { tag: "B2B & Edukasi", title: "Jakarta Travel Fair & Kuliah Tamu Polinela", loc: "Jakarta & Bandar Lampung", desc: "Partisipasi jejaring B2B industri pariwisata dan kuliah tamu Prodi Perjalanan Wisata Polinela.", icon: "landmark", g: ["#171717", "#3f3f46"], img: "img/gal-yogya.webp" }
 ];
 
 const TESTI = [];
 
 const FAQ = [
-  { q: "Apakah peserta bisa dijemput di Kota Metro, Bandar Lampung, atau Bandara Radin Inten II?", a: "Bisa. Penjemputan dapat diatur di area Kota Metro, Bandar Lampung, Bandara Radin Inten II, Stasiun Tanjung Karang, maupun Pelabuhan Bakauheni sesuai kesepakatan paket." },
-  { q: "Bagaimana jika cuaca laut memburuk saat jadwal wisata ke Pulau Pahawang atau Teluk Kiluan?", a: "Keselamatan peserta menjadi prioritas utama. Jika ada imbauan resmi penundaan berlayar karena gelombang tinggi, jadwal dapat digeser atau dialihkan ke rute wisata darat sesuai kesepakatan." },
-  { q: "Berapa jumlah minimal peserta untuk memesan paket wisata?", a: "Untuk jadwal gabungan (open trip) akhir pekan bisa diikuti mulai dari 1-2 orang. Untuk perjalanan privat keluarga atau kantor, kuota dan kendaraan disesuaikan mulai dari 4 hingga lebih dari 100 peserta." },
-  { q: "Bagaimana cara mengunci jadwal keberangkatan dan pembayaran uang muka?", a: "Setelah tanggal dan rincian paket disepakati melalui WhatsApp, jadwal dikunci dengan uang muka (DP) ke rekening resmi Puma Tour Lampung. Bukti konfirmasi tertulis langsung dikirim oleh admin." },
-  { q: "Apakah paket snorkeling sudah termasuk alat dan dokumentasi bawah air?", a: "Untuk paket reguler Pulau Pahawang dan sekitarnya sudah termasuk perahu jelajah, pelampung keselamatan, kacamata snorkeling, pemandu laut, serta foto dokumentasi bawah air bersama." },
-  { q: "Apakah bisa menyewa bus pariwisata saja tanpa paket wisata penuh?", a: "Bisa. PT Puma Star Jaya didukung penuh oleh PO Sumex 97 (PT Sumatera Express Erasindo). Anda dapat memilih kategori Transportasi & Armada atau langsung menghubungi admin via WhatsApp." }
+  { q: "Layanan apa saja yang tersedia di Watson Tour Lampung?", a: "Watson Tour Lampung melayani paket wisata (Pulau Pahawang, Teluk Kiluan, hingga rute Nusantara), outbound & team building di alam terbuka, corporate/entertaining gathering (70++ portofolio acara), serta event board games seperti Werewolf Game." },
+  { q: "Bagaimana konsep Event Board Games / Werewolf Game dari Watson Tour?", a: "Sebagai 1st Board Games Event Organizer di Lampung, kami menyediakan perlengkapan permainan, moderator/game master, dan skenario permainan (termasuk Werewolf Game) yang cocok untuk ice breaking kantor, komunitas, maupun acara kampus." },
+  { q: "Apakah bisa membuat konsep gathering atau outbound khusus sesuai anggaran kantor?", a: "Bisa. Anda cukup menginformasikan perkiraan jumlah peserta, tanggal acara, lokasi pilihan (alam terbuka, pantai, atau indoor), serta kisaran anggaran agar tim Watson Crew menyusun konsep yang sesuai." },
+  { q: "Bagaimana jika cuaca laut memburuk saat jadwal wisata ke Pulau Pahawang?", a: "Keselamatan peserta menjadi prioritas utama. Jika ada imbauan resmi penundaan berlayar karena gelombang tinggi, jadwal dapat dijadwalkan ulang atau dialihkan ke aktivitas darat/outbound sesuai kesepakatan bersama." },
+  { q: "Di mana lokasi kantor dan jam operasional admin Watson Tour Lampung?", a: "Kantor kami beralamat di Jl. Perintis Kemerdekaan No. 21, Tj. Gading, Kec. Kedamaian, Kota Bandar Lampung, Lampung 35228. Admin melayani konsultasi setiap hari pukul 09.00-17.00 WIB melalui WhatsApp +62 858-0991-0767." },
+  { q: "Bagaimana cara memesan atau mengunci tanggal kegiatan?", a: "Setelah konsep acara atau paket wisata dan rincian biaya disepakati lewat WhatsApp, jadwal dikunci dengan pembayaran uang muka (DP) ke rekening resmi yang dikonfirmasi admin Watson Tour Lampung." }
 ];
 
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -147,8 +134,8 @@ function waLink(msg) {
 }
 
 function bg(g) {
-  const c1 = Array.isArray(g) && g[0] ? g[0] : "#0a1d37";
-  const c2 = Array.isArray(g) && g[1] ? g[1] : "#123562";
+  const c1 = Array.isArray(g) && g[0] ? g[0] : "#111111";
+  const c2 = Array.isArray(g) && g[1] ? g[1] : "#3f3f46";
   return "linear-gradient(135deg, " + esc(c1) + " 0%, " + esc(c2) + " 100%)";
 }
 
@@ -156,7 +143,7 @@ function prefersReducedMotion() {
   return window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 }
 
-/* Ikon garis relevan terhadap konteks wisata pesisir, budaya, dan transportasi */
+/* Ikon garis relevan terhadap konteks wisata, outbound, dan board games */
 function renderSvgIcon(kind, size = 34) {
   const s = Number(size) || 34;
   const paths = {
@@ -165,7 +152,7 @@ function renderSvgIcon(kind, size = 34) {
     forest: "<path d=\"M12 3l6 8h-4l5 7H5l5-7H6l6-8Z\"/><path d=\"M12 18v3\"/>",
     landmark: "<path d=\"M4 20h16\"/><path d=\"M6 20v-7h12v7\"/><path d=\"M4 13l8-7 8 7\"/>",
     group: "<circle cx=\"9\" cy=\"8\" r=\"3\"/><circle cx=\"16\" cy=\"9\" r=\"2.5\"/><path d=\"M3 19c0-3 2.7-5 6-5s6 2 6 5\"/><path d=\"M15 14.5c2.5.3 4.5 2 4.5 4.5\"/>",
-    bus: "<rect x=\"3\" y=\"5\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M3 11h18\"/><circle cx=\"7.5\" cy=\"18.5\" r=\"1.5\"/><circle cx=\"16.5\" cy=\"18.5\" r=\"1.5\"/>",
+    dice: "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"3\"/><circle cx=\"8.5\" cy=\"8.5\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"15.5\" cy=\"8.5\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"8.5\" cy=\"15.5\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"15.5\" cy=\"15.5\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/>",
     briefcase: "<rect x=\"3\" y=\"7\" width=\"18\" height=\"13\" rx=\"2\"/><path d=\"M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2\"/><path d=\"M3 12h18\"/>",
     bed: "<path d=\"M3 18v-8\"/><path d=\"M3 14h18v4\"/><path d=\"M7 14v-3h5a3 3 0 0 1 3 3\"/><circle cx=\"7\" cy=\"9\" r=\"1.5\"/>",
     plane: "<path d=\"M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5Z\"/>"
@@ -188,6 +175,12 @@ function matchesDuration(days, bucket) {
   if (!bucket || bucket === "all") {
     return true;
   }
+  if (bucket === "1") {
+    return days === 1;
+  }
+  if (bucket === "2") {
+    return days === 2;
+  }
   if (bucket === "1-2") {
     return days >= 1 && days <= 2;
   }
@@ -202,14 +195,14 @@ function matchesDuration(days, bucket) {
 
 const state = {
   cat: "all",
-  country: "all",
   dest: "all",
-  dur: "all"
+  dur: "all",
+  showAll: false
 };
 
 function bindStaticWaLinks() {
   $$("[data-wa]").forEach((el) => {
-    const msg = el.getAttribute("data-wa") || ("Halo " + CONFIG.brand + ", saya ingin bertanya tentang paket wisata.");
+    const msg = el.getAttribute("data-wa") || ("Halo " + CONFIG.brand + ", saya ingin bertanya tentang paket wisata dan outbound.");
     el.setAttribute("href", waLink(msg));
     el.setAttribute("target", "_blank");
     el.setAttribute("rel", "noopener noreferrer");
@@ -267,6 +260,9 @@ function initHeroSlider() {
   const hero = $("#beranda");
   const slides = $$(".slide", hero);
   const dots = $$(".hero__dot", hero);
+  const prevBtn = $("#heroPrev");
+  const nextBtn = $("#heroNext");
+  const counterEl = $("#heroCounter");
   if (!hero || slides.length === 0) {
     return;
   }
@@ -287,6 +283,9 @@ function initHeroSlider() {
       dot.classList.toggle("is-active", active);
       dot.setAttribute("aria-selected", active ? "true" : "false");
     });
+    if (counterEl) {
+      counterEl.textContent = (current + 1) + " / " + slides.length;
+    }
   };
 
   const stopTimer = () => {
@@ -323,6 +322,19 @@ function initHeroSlider() {
     });
   });
 
+  if (prevBtn) {
+    prevBtn.addEventListener("click", () => {
+      showSlide(current - 1);
+      startTimer();
+    });
+  }
+  if (nextBtn) {
+    nextBtn.addEventListener("click", () => {
+      showSlide(current + 1);
+      startTimer();
+    });
+  }
+
   hero.addEventListener("mouseenter", () => {
     pointerInside = true;
     stopTimer();
@@ -346,15 +358,15 @@ function initHeroSlider() {
   startTimer();
 }
 
-function populateDestinations(selectedCountry) {
+function populateDestinations(selectedCat) {
   const destSelect = $("#fDest");
   if (!destSelect) {
     return;
   }
 
-  const filtered = selectedCountry === "all"
+  const filtered = selectedCat === "all"
     ? PACKAGES
-    : PACKAGES.filter((p) => p.country === selectedCountry);
+    : PACKAGES.filter((p) => p.cat === selectedCat);
 
   const uniqueDests = Array.from(new Set(filtered.map((p) => p.dest)));
   const opts = ["<option value=\"all\">Semua destinasi</option>"];
@@ -366,49 +378,79 @@ function populateDestinations(selectedCountry) {
   state.dest = destSelect.value;
 }
 
+function syncFilterUI() {
+  const catSelect = $("#fCat");
+  const destSelect = $("#fDest");
+  const durSelect = $("#fDur");
+  const resetTopBtn = $("#searchResetBtn");
+  if (catSelect) catSelect.value = state.cat;
+  if (destSelect) destSelect.value = state.dest;
+  if (durSelect) durSelect.value = state.dur;
+
+  $$("[data-chip-cat]").forEach((chip) => {
+    const active = chip.getAttribute("data-chip-cat") === state.cat;
+    chip.classList.toggle("is-active", active);
+    chip.setAttribute("aria-pressed", active ? "true" : "false");
+  });
+
+  if (resetTopBtn) {
+    const hasFilter = state.cat !== "all" || state.dest !== "all" || state.dur !== "all";
+    resetTopBtn.hidden = !hasFilter;
+  }
+}
+
 function initPackageSearchForm() {
-  const countrySelect = $("#fCountry");
+  const catSelect = $("#fCat");
   const destSelect = $("#fDest");
   const durSelect = $("#fDur");
   const form = $("#pkgSearchForm");
-  if (!countrySelect || !destSelect || !durSelect || !form) {
+  const resetTopBtn = $("#searchResetBtn");
+  if (!catSelect || !destSelect || !durSelect || !form) {
     return;
   }
 
-  const countries = Array.from(new Set(PACKAGES.map((p) => p.country)));
-  const countryOpts = ["<option value=\"all\">Semua wilayah</option>"];
-  countries.forEach((c) => {
-    countryOpts.push("<option value=\"" + esc(c) + "\">" + esc(c) + "</option>");
+  const catOpts = ["<option value=\"all\">Semua layanan</option>"];
+  Object.keys(CAT_META).forEach((key) => {
+    catOpts.push("<option value=\"" + esc(key) + "\">" + esc(CAT_META[key].label) + "</option>");
   });
-  countrySelect.innerHTML = countryOpts.join("");
+  catSelect.innerHTML = catOpts.join("");
   populateDestinations("all");
 
-  countrySelect.addEventListener("change", () => {
+  catSelect.addEventListener("change", () => {
     state.dest = "all";
-    populateDestinations(countrySelect.value);
+    populateDestinations(catSelect.value);
   });
 
   form.addEventListener("submit", (ev) => {
     ev.preventDefault();
-    state.cat = "all";
-    state.country = countrySelect.value;
+    state.cat = catSelect.value;
     state.dest = destSelect.value;
     state.dur = durSelect.value;
+    state.showAll = false;
+    syncFilterUI();
     renderPackages();
     scrollToSection("#paket");
   });
+
+  $$("[data-chip-cat]").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      const catKey = chip.getAttribute("data-chip-cat") || "all";
+      applyCategoryFilter(catKey, true);
+    });
+  });
+
+  if (resetTopBtn) {
+    resetTopBtn.addEventListener("click", resetAllFilters);
+  }
 }
 
 function applyCategoryFilter(catKey, shouldScroll) {
   state.cat = CAT_META[catKey] ? catKey : "all";
-  state.country = "all";
   state.dest = "all";
   state.dur = "all";
-  const countrySelect = $("#fCountry");
-  const durSelect = $("#fDur");
-  if (countrySelect) countrySelect.value = "all";
-  populateDestinations("all");
-  if (durSelect) durSelect.value = "all";
+  state.showAll = false;
+  populateDestinations(state.cat);
+  syncFilterUI();
   renderPackages();
   if (shouldScroll) scrollToSection("#paket");
 }
@@ -423,6 +465,7 @@ function renderPackages() {
   const loadingBox = $("#pkgLoading");
   const grid = $("#pkgGrid");
   const moreBox = $("#pkgMore");
+  const toggleBtn = $("#toggleAllPkgBtn");
   const emptyBox = $("#pkgEmpty");
   const emptyDesc = $("#pkgEmptyDesc");
   const emptyWaBtn = $("#emptyWaBtn");
@@ -441,9 +484,6 @@ function renderPackages() {
       if (state.cat !== "all" && p.cat !== state.cat) {
         return false;
       }
-      if (state.country !== "all" && p.country !== state.country) {
-        return false;
-      }
       if (state.dest !== "all" && p.dest !== state.dest) {
         return false;
       }
@@ -458,7 +498,7 @@ function renderPackages() {
     }
     errBox.hidden = true;
 
-    const visibleList = list.slice(0, MAX_HOME_PACKAGES);
+    const visibleList = state.showAll ? list : list.slice(0, MAX_HOME_PACKAGES);
     countEl.textContent = "Menampilkan " + visibleList.length + " dari " + list.length + " paket";
 
     if (list.length === 0) {
@@ -473,19 +513,17 @@ function renderPackages() {
       if (state.cat !== "all" && CAT_META[state.cat]) {
         parts.push("kategori " + CAT_META[state.cat].label);
       }
-      if (state.country !== "all") {
-        parts.push("wilayah " + state.country);
-      }
       if (state.dest !== "all") {
         parts.push("destinasi " + state.dest);
       }
       if (state.dur !== "all") {
-        parts.push("durasi " + state.dur + " hari");
+        const durTextMap = { "1": "1 hari / sesi", "2": "2 hari" };
+        parts.push("durasi " + (durTextMap[state.dur] || (state.dur + " hari")));
       }
 
       const criteriaText = parts.length > 0 ? parts.join(", ") : "kriteria yang dipilih";
       if (emptyDesc) {
-        emptyDesc.textContent = "Belum ada paket reguler untuk " + criteriaText + ". Anda dapat menghapus filter atau meminta tim kami menyusun rute khusus.";
+        emptyDesc.textContent = "Belum ada paket reguler untuk " + criteriaText + ". Anda dapat menghapus filter atau meminta Watson Crew menyusun konsep khusus.";
       }
       if (emptyWaBtn) {
         emptyWaBtn.setAttribute("href", waLink("Halo " + CONFIG.brand + ", saya mencari paket khusus untuk " + criteriaText + ". Mohon rekomendasinya."));
@@ -503,7 +541,7 @@ function renderPackages() {
       const durText = durationLabel(p.days, p.nights);
       const waMsg = "Halo " + CONFIG.brand + ", saya ingin menanyakan detail paket \"" + p.name + "\" (" + durText + ").";
       const thumbMedia = p.img
-        ? "<img class=\"card__img\" src=\"" + esc(p.img) + "\" alt=\"Suasana destinasi " + esc(p.name) + "\" width=\"800\" height=\"500\" loading=\"lazy\">"
+        ? "<img class=\"card__img\" src=\"" + esc(p.img) + "\" alt=\"Suasana kegiatan " + esc(p.name) + "\" width=\"800\" height=\"500\" loading=\"lazy\">"
         : "<span class=\"card__icon-wrap\" aria-hidden=\"true\">" + renderSvgIcon(p.icon || "island", 34) + "</span>";
 
       return (
@@ -533,6 +571,9 @@ function renderPackages() {
 
     if (moreBox) {
       moreBox.hidden = list.length <= MAX_HOME_PACKAGES;
+      if (toggleBtn) {
+        toggleBtn.textContent = state.showAll ? "Tampilkan Lebih Sedikit" : "Lihat Semua Paket (" + list.length + ")";
+      }
     }
   } catch (_err) {
     if (loadingBox) {
@@ -565,7 +606,7 @@ function renderCategories() {
         "<div class=\"cat-card__icon\">" + renderSvgIcon(srv.icon, 28) + "</div>" +
         "<h3 class=\"cat-card__title\">" + esc(srv.title) + "</h3>" +
         "<p class=\"cat-card__desc\">" + esc(srv.desc) + "</p>" +
-        "<span class=\"cat-card__count\">" + esc(srv.cta) + "</span>" +
+        "<span class=\"cat-card__count\">" + esc(srv.cta) + " <span aria-hidden=\"true\">&rarr;</span></span>" +
       "</div>";
 
     if (srv.waMsg) {
@@ -640,26 +681,48 @@ function renderGallery() {
 
   const expandIcon = "<svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7\"/></svg>";
 
-  grid.innerHTML = GALLERY.map((item, idx) => {
-    const cls = "gal-item" + (item.wide ? " gal-item--wide" : "");
+  const buildGalCard = (item, idx, isClone) => {
+    const num = String(idx + 1).padStart(2, "0");
     const media = item.img
-      ? "<img class=\"gal-item__img\" src=\"" + esc(item.img) + "\" alt=\"" + esc(item.title + " di " + item.loc) + "\" width=\"800\" height=\"600\" loading=\"lazy\">"
+      ? "<img class=\"gal-item__img\" src=\"" + esc(item.img) + "\" alt=\"" + (isClone ? "" : esc(item.title + " di " + item.loc)) + "\" width=\"800\" height=\"600\" loading=\"lazy\">"
       : "<div class=\"gal-item__art\" aria-hidden=\"true\">" + renderSvgIcon(item.icon || "island", 46) + "</div>";
+    const tabAttr = isClone ? " tabindex=\"-1\"" : "";
+    const ariaAttr = isClone ? "" : " aria-label=\"Perbesar foto " + esc(item.title) + "\"";
 
     return (
-      "<button class=\"" + cls + "\" type=\"button\" data-gal-idx=\"" + idx + "\" aria-label=\"Perbesar foto " + esc(item.title) + "\">" +
+      "<button class=\"gal-item\" type=\"button\" data-gal-idx=\"" + idx + "\"" + tabAttr + ariaAttr + ">" +
         "<div class=\"gal-item__media\" style=\"background:" + bg(item.g) + ";\">" +
           media +
-          "<span class=\"gal-item__badge\">" + esc(item.tag || "Dokumentasi") + "</span>" +
           "<span class=\"gal-item__zoom\" aria-hidden=\"true\">" + expandIcon + "</span>" +
         "</div>" +
         "<div class=\"gal-item__cap\">" +
+          "<div class=\"gal-item__meta\">" +
+            "<span class=\"gal-item__tag\">" + esc(num + " — " + (item.tag || "Dokumentasi")) + "</span>" +
+            "<span class=\"gal-item__loc\">" + esc(item.loc) + "</span>" +
+          "</div>" +
           "<span class=\"gal-item__title\">" + esc(item.title) + "</span>" +
-          "<span class=\"gal-item__loc\">" + esc(item.loc) + "</span>" +
         "</div>" +
       "</button>"
     );
-  }).join("");
+  };
+
+  const leftCol = GALLERY.map((item, idx) => ({ item, idx })).filter((entry) => entry.idx % 2 === 0);
+  const rightCol = GALLERY.map((item, idx) => ({ item, idx })).filter((entry) => entry.idx % 2 === 1);
+
+  const renderCol = (entries, dirClass) => {
+    const primaryHtml = entries.map((e) => buildGalCard(e.item, e.idx, false)).join("");
+    const cloneHtml = entries.map((e) => buildGalCard(e.item, e.idx, true)).join("");
+    return (
+      "<div class=\"gal-col " + dirClass + "\">" +
+        "<div class=\"gal-track\">" +
+          "<div class=\"gal-group\">" + primaryHtml + "</div>" +
+          "<div class=\"gal-group\" aria-hidden=\"true\">" + cloneHtml + "</div>" +
+        "</div>" +
+      "</div>"
+    );
+  };
+
+  grid.innerHTML = renderCol(leftCol, "gal-col--up") + renderCol(rightCol, "gal-col--down");
 
   const dlg = $("#galleryDialog");
   const dlgTag = $("#galDlgTag");
@@ -858,7 +921,7 @@ function initContactForm() {
     const note = noteEl ? noteEl.value.trim() : "";
 
     if (!sender) {
-      showMsg("Mohon isi nama atau instansi Anda terlebih dahulu.", false);
+      showMsg("Mohon isi nama, instansi, atau komunitas Anda terlebih dahulu.", false);
       nameEl.focus();
       return;
     }
@@ -871,7 +934,7 @@ function initContactForm() {
     if (note) {
       lines.push("- Detail peserta & tanggal: " + note);
     }
-    lines.push("Mohon informasi jadwal dan estimasi biayanya.");
+    lines.push("Mohon informasi konsep, jadwal, dan estimasi biayanya.");
 
     showMsg("Pesan siap dikirim. Membuka percakapan WhatsApp...", true);
     window.open(waLink(lines.join("\n")), "_blank", "noopener,noreferrer");
@@ -881,11 +944,18 @@ function initContactForm() {
 function initStateButtons() {
   const resetBtn = $("#resetFilterBtn");
   const retryBtn = $("#retryPkgBtn");
+  const toggleBtn = $("#toggleAllPkgBtn");
   if (resetBtn) {
     resetBtn.addEventListener("click", resetAllFilters);
   }
   if (retryBtn) {
     retryBtn.addEventListener("click", renderPackages);
+  }
+  if (toggleBtn) {
+    toggleBtn.addEventListener("click", () => {
+      state.showAll = !state.showAll;
+      renderPackages();
+    });
   }
 }
 
