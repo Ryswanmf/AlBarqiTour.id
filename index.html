@@ -27,13 +27,6 @@
         </span>
       </a>
 
-      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
-          <path class="nav-toggle__bars" d="M4 7h16M4 12h16M4 17h16"/>
-        </svg>
-        <span data-i18n="nav.menu">Menu</span>
-      </button>
-
       <div class="nav-menu" id="navMenu">
         <ul class="nav-links">
           <li><a href="#beranda" data-i18n="nav.home">Beranda</a></li>
@@ -72,13 +65,20 @@
           <li><a href="#tentang-kami" data-i18n="nav.about">Tentang</a></li>
           <li><a href="#kontak" data-i18n="nav.contact">Kontak</a></li>
         </ul>
-        <div class="nav-actions">
-          <a class="btn btn--navy btn--sm" href="https://wa.me/6285269374291" data-wa-key="nav" data-wa="Halo BarqiTour.id (Al Barqi Tour and Travel), saya ingin berkonsultasi mengenai rencana perjalanan wisata atau edutrip." data-i18n="nav.cta">Konsultasi Trip</a>
-          <div class="lang-switch" id="langSwitch" role="group" aria-label="Pilih bahasa" data-i18n-aria="lang.aria">
-            <button class="lang-switch__btn is-active" type="button" data-lang="id" aria-pressed="true">ID</button>
-            <button class="lang-switch__btn" type="button" data-lang="en" aria-pressed="false">EN</button>
-          </div>
+        <a class="btn btn--navy btn--sm" href="https://wa.me/6285269374291" data-wa-key="nav" data-wa="Halo BarqiTour.id (Al Barqi Tour and Travel), saya ingin berkonsultasi mengenai rencana perjalanan wisata atau edutrip." data-i18n="nav.cta">Konsultasi Trip</a>
+      </div>
+
+      <div class="topbar__controls">
+        <div class="lang-switch" id="langSwitch" role="group" aria-label="Pilih bahasa" data-i18n-aria="lang.aria">
+          <button class="lang-switch__btn is-active" type="button" data-lang="id" aria-pressed="true">ID</button>
+          <button class="lang-switch__btn" type="button" data-lang="en" aria-pressed="false">EN</button>
         </div>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <path class="nav-toggle__bars" d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <span data-i18n="nav.menu">Menu</span>
+        </button>
       </div>
     </nav>
   </header>
